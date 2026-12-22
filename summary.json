@@ -1,0 +1,82 @@
+{
+  "case": 4,
+  "board": "A20",
+  "placements": 205,
+  "fixed_count": 7,
+  "fixed": [
+    "J101",
+    "J201",
+    "J301",
+    "J601",
+    "J602",
+    "J603",
+    "J604"
+  ],
+  "seconds": 104.7,
+  "manual_top": 201,
+  "knit_top": 205,
+  "manual_bottom": [
+    "C312",
+    "C315",
+    "C317",
+    "R320"
+  ],
+  "knit_bottom": [],
+  "changed_face": [
+    "C312",
+    "C315",
+    "C317",
+    "R320"
+  ],
+  "origin_shift_y": 0.0,
+  "excluded_two_pad_nets": [],
+  "groups": [
+    {
+      "what": "all eligible nets",
+      "pairs": 115,
+      "nearer": 57,
+      "farther": 58,
+      "human": 3067.381674419729,
+      "knit": 1656.6608588277638,
+      "delta": -1410.720815591965,
+      "change_pct": -45.9910426979661
+    },
+    {
+      "what": "BUFF_IN",
+      "pairs": 20,
+      "nearer": 20,
+      "farther": 0,
+      "human": 2374.073220049021,
+      "knit": 616.9533216029944,
+      "delta": -1757.1198984460266,
+      "change_pct": -74.01287726120532
+    },
+    {
+      "what": "BUFF_OUT",
+      "pairs": 20,
+      "nearer": 4,
+      "farther": 16,
+      "human": 307.83636755532535,
+      "knit": 495.65183569788263,
+      "delta": 187.81546814255728,
+      "change_pct": 61.01146191208304
+    },
+    {
+      "what": "W5500_CLK",
+      "pairs": 1,
+      "nearer": 0,
+      "farther": 1,
+      "human": 8.751722973232186,
+      "knit": 55.66008519379035,
+      "delta": 46.90836222055817,
+      "change_pct": 535.9900257815631
+    }
+  ],
+  "span": {
+    "nets": 161,
+    "human": 6209.6004,
+    "knit": 4782.1712,
+    "delta": -1427.4292000000005,
+    "change_pct": -22.987456648579197
+  }
+}
